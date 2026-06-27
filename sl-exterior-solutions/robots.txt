@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://slexteriorsolutions.com/sitemap.xml
+
+# Disallow admin or private paths
+Disallow: /admin/
+Disallow: /private/
